@@ -21,6 +21,9 @@ env/
 *.db-shm
 .code-review-graph/
 
+# Installer backups
+.gemini/settings.json.bak
+
 # IDE
 .idea/
 .vscode/
